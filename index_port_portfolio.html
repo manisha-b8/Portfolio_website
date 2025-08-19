@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manisha Sheoran Portfolio</title>
+  <link rel="stylesheet" href="Mani_portstyle.css" />
+</head>
+<body>
+  <button id="scrollTopBtn" onclick="scrollToTop()">⬆</button>
+  <button id="homeBtn" onclick="goHome()">🏠 Home</button>
+
+  <header>
+    <nav>
+      <h1 class="logo">Manisha</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button onclick="toggleTheme()" class="theme-toggle">🎨</button>
+    </nav>
+  </header>
+
+  <section id="home" class="section-depth fade-in delay-1">
+    <h2>Welcome to My Portfolio</h2>
+    <p>I build bright and interactive websites with HTML, CSS, JS, and more!</p>
+  </section>
+
+  <section id="about" class="section-depth fade-in delay-2">
+    <h2>About Me</h2>
+    <p>I’m a front-end developer passionate about colorful, user-friendly web experiences. I love bringing websites to life using animations, pastel palettes, and engaging designs.</p>
+  </section>
+
+  <section id="skills" class="section-depth fade-in delay-3">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"> Python</div>
+      <div class="skill"> HTML</div>
+      <div class="skill"> CSS</div>
+      <div class="skill"> JavaScript</div>
+      <div class="skill"> Power BI</div>
+      <div class="skill"> C</div>
+      <div class="skill"> SQL</div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-depth fade-in delay-4">
+    <h2>My Projects</h2>
+    <div class="project"><p>🌡️ Temperature App</p><p> A web app to convert between Celsius, Fahrenheit, and Kelvin.</p></div>
+    <div class="project"><p>⭕❌ Tic Tac Toe Game</p> <p> A fun and interactive browser-based two-player game.</p></div>
+    <div class="project"><p>🌿 Nature Website </p><p> A beautiful, green-themed site showcasing nature facts.</p></div>
+    <div class="project"><p>🛡️ Women Protection App</p> <p> A safety app with emergency features for women.</p></div>
+    <div class="project"><p>🗣️ AI Voice Assistant</p> <p> A Python-based assistant that responds to voice commands.</p></div>
+    <div class="project"><p>🌐 Portfolio Website</p> <p> This stylish site that you're currently viewing!</p></div>
+  </section>
+
+  <section id="contact" class="section-depth fade-in delay-5">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="4"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="Mani_portscript.js"></script>
+</body>
+</html>
